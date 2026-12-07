@@ -1,0 +1,93 @@
+{
+    "projects":[
+        {
+            "company": "adobeXD",
+            "logo": "/assets/images/adobe xd logo.png",
+            "project": "Chakra Soft UI Version",
+            "budget": "$14,00",
+            "progress": 60
+        },
+        {
+            "company": "Atlassian",
+            "logo": "/assets/images/Atlassian logo.png",
+            "project": "Add Progress Track",
+            "budget": "$3,000",
+            "progress": 10
+        },
+        {
+            "company": "Slack",
+            "logo": "",
+            "project": "Fix Platform Errors",
+            "budget": "Not set",
+            "progress": 100
+        },
+        {
+            "company": "Spotify",
+            "logo": "",
+            "project": "Launch our Mobile App",
+            "budget": "$32,000",
+            "progress": 100
+        },
+        {
+            "company": "Atlassian",
+            "logo": "",
+            "project": "Add the New Pricing Page",
+            "budget": "$400",
+            "progress": 25
+        },
+        {
+            "company": "Invision",
+            "logo": "",
+            "project": "Redesign New Online Shop",
+            "budget": "$7,600",
+            "progress": 40
+        }
+    ],
+
+
+    "orders": [
+        {
+            "name": "$2400, Design changes",
+            "order_icon": "bi bi-bell-fill",
+            "date": "22 DEC",
+            "time": "7:20 PM",
+            "color": "cyan"
+        },
+        {
+            "name": "New order #4219423",
+            "order_icon": "bi bi-filetype-html",
+            "date": "21 DEC",
+            "time": "11:21 PM",
+            "color": "red"
+        },
+        {
+            "name": "Server Payments for April",
+            "order_icon": "bi bi-cart-fill",
+            "date": "21 DEC",
+            "time": "9:28 PM",
+            "color": "rgb(49, 145, 255)"
+        },
+        {
+            "name": "New card added for order #3210145",
+            "order_icon": "bi bi-credit-card-fill",
+            "date": "20 DEC",
+            "time": "3:52 PM",
+            "color": "orange"
+        },
+        {
+            "name": "Unlock packages for Development",
+            "order_icon": "bi bi-dropbox",
+            "date": "19 DEC",
+            "time": "11:35 PM",
+            "color": "purple"
+        },
+        {
+            "name": "New order #9851258",
+            "order_icon": "bi bi-file-earmark-pdf-fill",
+            "date": "18 DEC",
+            "time": "4:41 PM",
+            "color": "magenta"
+        }
+    ]
+
+}
